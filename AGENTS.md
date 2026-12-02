@@ -55,6 +55,7 @@
 - Preserve approved interfaces unless I explicitly request a redesign.
 - Change only the requested elements and avoid modifying unrelated UI components.
 - Prefer SkellCore shared UI components and the existing **Quick4 local renderer** for fast previews and inspections.
+- For Quick4 recovery, follow [the offline recovery guide](docs/QUICK4_RECOVERY.md). A failed Library title search is not proof that the kit is absent: check the paginated file inventory for the exact archive name, verify its checksum, reuse the matching local dependency cache and resume interrupted native builds. Distinguish replay of an older renderer from a current-source build. For non-JUCE editors, capture the actual application using its own runtime.
 - Use real application screenshots to verify visual changes.
 - **Mandatory screenshot → inspect → fix → rescreenshot loop:** after every meaningful UI change, open the exact latest real app/plugin screenshots yourself, visually audit for asset bleed, clipped or overlapping controls, wrong scale, misalignment, contrast, shadows, animations and broken states, and proactively fix **all visible defects** before declaring polish complete. Rebuild and re-inspect the corrected screenshots.
 - Do not treat a passing build, automated geometry assertion or screenshot file's existence as proof that the UI looks correct. Report any remaining unverified visual issue explicitly.
