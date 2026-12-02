@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "kit": "SKELLY_LOCAL_VST3_QA_KIT_V2_2026-12-02.zip",
+  "source": "qa/local-vst3",
+  "quick4_inventory_commit": "e805e0724ac71ddf58d048eaf4817a8f5660dc99",
+  "scope": "Initial shared QA adoption queue; no per-repository native pass implied by existing staged contracts",
+  "projects": [
+    {
+      "repository": "skellyruno/skelliere-rack",
+      "quick4_mode": "native-audit",
+      "staged_contract_commit": "7133dc9b80afb22de36f9afb56ff5bd4b54bce55",
+      "contract_readback_verified": true,
+      "qa_status": "pedalboard raw-normalized and SDK controller verified on 9463c3ee6e626c01f6e189b98616ba61755328a4; full DAW pending"
+    },
+    {
+      "repository": "skellyruno/skell-preset-vst",
+      "quick4_mode": "native-audit",
+      "staged_contract_commit": "ea9340ae1ef31b085ddf7580072d9a9702c5f771",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-separator-vst",
+      "quick4_mode": "native-audit",
+      "staged_contract_commit": "44c84dc0959d740f704ae9fc1b1bd15c6b0c2481",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-spectre-vst",
+      "quick4_mode": "native-audit",
+      "staged_contract_commit": "c65cbebafd3031665cf9eefab475176f5ab1ec5e",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-master-vst",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "62643cb44b4739bd035b7d88c6856b6af04278db",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-deesser-vst",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "3dafa09fdb254b7e8a90849124c62c948c98bf87",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-silence-vst",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "9df2321d980c094fe73b00e1e5b2e24d3c834cae",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-flang-vst",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "daf1f89ef07657f2c556082e2d0ae493e8a9879c",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-choir-vst",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "c32fbb7df9c05e091a687278fccd7c92143c1065",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skelltune-playground",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "d716cde5c465834199d15c603f9ebb5695c1bcf6",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-fan-vst",
+      "quick4_mode": "legacy-router",
+      "staged_contract_commit": "b56ede91b3a0e6c8a8e966b5a3a10a6e2c9f9220",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-adliblab-vst",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "0f4d742a05465efb0cbd19a8d8749a6acfc5a8c4",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-necromancer-vst",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "9f48e6a330ac1c1524936ec3ce64b98583a7c9df",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-spacer-vst",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "6820201bef744e714d4728f2a7a553a250f950b1",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-gate-vst",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "0b1c4f6f23ab4aea42bfbb3694062495eaa7926f",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-rack-vst",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "16e6974fc8d5fe50e4843f22b180540b7f8c3f2d",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-afar-vst",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "8b7a76c0b86b09635667bbbf9899963707dc0804",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skellay",
+      "quick4_mode": "custom-renderer",
+      "staged_contract_commit": "d404c9cf9b2b8e9d994e388e84c89900cf1e9c52",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-autotune-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "3cdd58ec64d33bdd9a1e2583cf570e449ac61419",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-delay-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "9926be8ef415a19bbdbf24e2531efec9a9fed8e8",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/MetaTuneInspiredvst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "8eeb83d0b1e3f8bb37a0bbd103039cd7cfa6f086",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/EndlessSmileInspired-VST3",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "af8b14f73db5a95c279f6763ae850bbb14b96dc5",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-key-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "0d8b8e485ab973e1af661de3aa47f3086cc477ed",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-scratch-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "1294c2155932aa14964d065ed91bea955fd57ec9",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-stop-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "8f231d8aedc39fb80e924b0b16b983c374a0eabe",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-eq-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "91d9820d32abfcad5598127291bcfae2e383ff28",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-chess-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "e9f375d8bfad9330ee3be708ddd2dbc9770dbd05",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-maw-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "95df7991df4cdd220d15a7669cc0774f6970e5d4",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-cast-vst",
+      "quick4_mode": "adapter-needed",
+      "staged_contract_commit": "276c475d722ee3fbd2156704eeced0c38b1f5bb1",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    },
+    {
+      "repository": "skellyruno/skell-snap",
+      "quick4_mode": "source-needed",
+      "staged_contract_commit": "43cdc80302c9b30abdad6bf7d23e5b53ff6f326e",
+      "contract_readback_verified": true,
+      "qa_status": "await exact active-source native build and per-project host fixtures"
+    }
+  ]
+}
