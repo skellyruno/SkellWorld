@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "quick4_commit": "e805e0724ac71ddf58d048eaf4817a8f5660dc99",
+  "rollout_branch": "feature/quick4-rollout-20261202",
+  "status": "staged-unmerged",
+  "projects": [
+    {
+      "repository": "skellyruno/skelliere-rack",
+      "commit": "7133dc9b80afb22de36f9afb56ff5bd4b54bce55",
+      "mode": "native-audit",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-preset-vst",
+      "commit": "ea9340ae1ef31b085ddf7580072d9a9702c5f771",
+      "mode": "native-audit",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-separator-vst",
+      "commit": "44c84dc0959d740f704ae9fc1b1bd15c6b0c2481",
+      "mode": "native-audit",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-spectre-vst",
+      "commit": "c65cbebafd3031665cf9eefab475176f5ab1ec5e",
+      "mode": "native-audit",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-master-vst",
+      "commit": "62643cb44b4739bd035b7d88c6856b6af04278db",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-deesser-vst",
+      "commit": "3dafa09fdb254b7e8a90849124c62c948c98bf87",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-silence-vst",
+      "commit": "9df2321d980c094fe73b00e1e5b2e24d3c834cae",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-flang-vst",
+      "commit": "daf1f89ef07657f2c556082e2d0ae493e8a9879c",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-choir-vst",
+      "commit": "c32fbb7df9c05e091a687278fccd7c92143c1065",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skelltune-playground",
+      "commit": "d716cde5c465834199d15c603f9ebb5695c1bcf6",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-fan-vst",
+      "commit": "b56ede91b3a0e6c8a8e966b5a3a10a6e2c9f9220",
+      "mode": "legacy-router",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-adliblab-vst",
+      "commit": "0f4d742a05465efb0cbd19a8d8749a6acfc5a8c4",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-necromancer-vst",
+      "commit": "9f48e6a330ac1c1524936ec3ce64b98583a7c9df",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-spacer-vst",
+      "commit": "6820201bef744e714d4728f2a7a553a250f950b1",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-gate-vst",
+      "commit": "0b1c4f6f23ab4aea42bfbb3694062495eaa7926f",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-rack-vst",
+      "commit": "16e6974fc8d5fe50e4843f22b180540b7f8c3f2d",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-afar-vst",
+      "commit": "8b7a76c0b86b09635667bbbf9899963707dc0804",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skellay",
+      "commit": "d404c9cf9b2b8e9d994e388e84c89900cf1e9c52",
+      "mode": "custom-renderer",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-autotune-vst",
+      "commit": "3cdd58ec64d33bdd9a1e2583cf570e449ac61419",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-delay-vst",
+      "commit": "9926be8ef415a19bbdbf24e2531efec9a9fed8e8",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/MetaTuneInspiredvst",
+      "commit": "8eeb83d0b1e3f8bb37a0bbd103039cd7cfa6f086",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/EndlessSmileInspired-VST3",
+      "commit": "af8b14f73db5a95c279f6763ae850bbb14b96dc5",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-key-vst",
+      "commit": "0d8b8e485ab973e1af661de3aa47f3086cc477ed",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-scratch-vst",
+      "commit": "1294c2155932aa14964d065ed91bea955fd57ec9",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-stop-vst",
+      "commit": "8f231d8aedc39fb80e924b0b16b983c374a0eabe",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-eq-vst",
+      "commit": "91d9820d32abfcad5598127291bcfae2e383ff28",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-chess-vst",
+      "commit": "e9f375d8bfad9330ee3be708ddd2dbc9770dbd05",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-maw-vst",
+      "commit": "95df7991df4cdd220d15a7669cc0774f6970e5d4",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-cast-vst",
+      "commit": "276c475d722ee3fbd2156704eeced0c38b1f5bb1",
+      "mode": "adapter-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    },
+    {
+      "repository": "skellyruno/skell-snap",
+      "commit": "43cdc80302c9b30abdad6bf7d23e5b53ff6f326e",
+      "mode": "source-needed",
+      "contract_readback_verified": true,
+      "native_verification_of_rollout_commit": "not performed"
+    }
+  ]
+}

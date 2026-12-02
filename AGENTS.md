@@ -132,3 +132,8 @@
 ## Offline JUCE / Quick4 continuity
 
 - At the start of every Skelly development chat, locate and reuse the newest verified SKELLY_QUICK4_OFFLINE_KIT in ChatGPT Library (initial bundle: /SKELLY_QUICK4_OFFLINE_KIT_2026-11-26.zip) for the project's pinned JUCE version and matching offline dependencies; verify checksums, use local JUCE_PATH with FetchContent disconnected, resume existing build caches, and build/capture/inspect the actual UI. Do not refetch a cached dependency or claim native visual success before compilation and screenshot inspection. Debian 13 amd64 overlay is platform-specific; never replace system DNS or core libraries to force the build.
+
+
+## Shared Quick4 verification standard
+
+Use [the pinned repository standard](https://github.com/skellyruno/quick4/blob/e805e0724ac71ddf58d048eaf4817a8f5660dc99/docs/REPOSITORY_STANDARD.md) for plugin development. The rollout inventory is `docs/QUICK4_ROLLOUT_20261202.md` and `docs/quick4-rollout-20261202.json`. Reuse verified offline JUCE/dependencies and build caches; run real UI capture, inspect, repair and recapture, DSP A/B, state compatibility, timing and Windows host evidence. Keep production workflows and existing project rules intact. Staged rollout is not native or release approval.
