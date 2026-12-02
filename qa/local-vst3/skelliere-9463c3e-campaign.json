@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "project": "skelliere-rack",
+  "commit": "9463c3ee6e626c01f6e189b98616ba61755328a4",
+  "binary_sha256": "5244750bb64ffdfa962b252758848afd6b78bbae2ec097f0cbde97267ec0eb07",
+  "plugin_name": "Skelliere Rack",
+  "cases": [
+    {
+      "id": "delay2_44100",
+      "rate": 44100,
+      "block": 128,
+      "seconds": 15,
+      "instances": 2,
+      "channels": 2,
+      "timeout": 120,
+      "fixture": "skelliere-9463c3e-delay2.json",
+      "fixture_sha256": "4fe2f6d7bad5aa19569fba0f940d19b91189607e3cffd584e836c435ac9c56bd",
+      "state_parameters": 3933,
+      "min_delta_peak": 0.001,
+      "max_peak": 1.0,
+      "max_latency_samples": 0
+    },
+    {
+      "id": "delay3_48000_sustained",
+      "rate": 48000,
+      "block": 257,
+      "seconds": 60,
+      "instances": 2,
+      "channels": 2,
+      "timeout": 120,
+      "fixture": "skelliere-9463c3e-delay3.json",
+      "fixture_sha256": "9ca7390c5ab6bba5a2aac3db25ef960950879c6276ccc349aaaf894905a178c9",
+      "state_parameters": 3933,
+      "min_delta_peak": 0.001,
+      "max_peak": 1.0,
+      "max_latency_samples": 0
+    },
+    {
+      "id": "delay2_96000",
+      "rate": 96000,
+      "block": 64,
+      "seconds": 15,
+      "instances": 2,
+      "channels": 2,
+      "timeout": 120,
+      "fixture": "skelliere-9463c3e-delay2.json",
+      "fixture_sha256": "4fe2f6d7bad5aa19569fba0f940d19b91189607e3cffd584e836c435ac9c56bd",
+      "state_parameters": 3933,
+      "min_delta_peak": 0.001,
+      "max_peak": 1.0,
+      "max_latency_samples": 0
+    },
+    {
+      "id": "delay3_192000",
+      "rate": 192000,
+      "block": 257,
+      "seconds": 10,
+      "instances": 1,
+      "channels": 2,
+      "timeout": 120,
+      "fixture": "skelliere-9463c3e-delay3.json",
+      "fixture_sha256": "9ca7390c5ab6bba5a2aac3db25ef960950879c6276ccc349aaaf894905a178c9",
+      "state_parameters": 3933,
+      "min_delta_peak": 0.001,
+      "max_peak": 1.0,
+      "max_latency_samples": 0
+    }
+  ]
+}
