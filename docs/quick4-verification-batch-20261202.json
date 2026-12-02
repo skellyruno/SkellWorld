@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "quick4_commit": "da1ce7221fc81e6d1bd4658cb220a0a4a0ae81a5",
+  "original_catalog": "docs/quick4-rollout-20261202.json",
+  "scope": "Rollout verification, not release approval. All other catalog entries retain their staged status.",
+  "plugin_rows": [
+    {
+      "repository": "skellyruno/skell-preset-vst",
+      "verified_source": "ea9340ae1ef31b085ddf7580072d9a9702c5f771",
+      "current_rollout": "6dd4416e2661b9654c6165a099aca482dc47e3f9",
+      "windows_run": 46898763114,
+      "windows_checkout": "0865d91c65859ddb153ca0fa01c0f72103685bd9",
+      "windows_tree_equivalent": true,
+      "native_capture": "fresh local 16 views plus contact sheet",
+      "new_head_runs": [
+        46911870007
+      ],
+      "host": "pending"
+    },
+    {
+      "repository": "skellyruno/skelliere-rack",
+      "verified_source": "7133dc9b80afb22de36f9afb56ff5bd4b54bce55",
+      "current_rollout": "84db3e1dd48fa1ead944d8f22e3be47fe5f9a684",
+      "windows_run": 46898753063,
+      "native_capture": "fresh local four primary scenes, contact sheet and 64 motion images; legacy renderer; owner native imports off",
+      "new_head_runs": [
+        46911891410,
+        46911908955
+      ],
+      "host": "pending"
+    },
+    {
+      "repository": "skellyruno/skell-deesser-vst",
+      "verified_source": "3dafa09fdb254b7e8a90849124c62c948c98bf87",
+      "current_rollout": "08b522c436b3036ebe691b24b6b463fe2d0801f4",
+      "windows_run": 46896171193,
+      "native_capture": "fresh local 19 primary scenes and three popup scenes, two contact sheets",
+      "package_finding": "invalid moduleinfo.json trailing commas; corrected packaging workflow awaiting CI",
+      "new_head_runs": [
+        46912066833
+      ],
+      "host": "pending"
+    },
+    {
+      "repository": "skellyruno/skell-chess-vst",
+      "verified_source": "e9f375d8bfad9330ee3be708ddd2dbc9770dbd05",
+      "current_rollout": "4462ba6a12732d4b2426ee0f8461cddd90ef6758",
+      "windows_run": 46897426351,
+      "native_capture": "local Quick4 adapter not yet verified",
+      "package_finding": "invalid moduleinfo.json trailing commas; corrected packaging workflow awaiting CI",
+      "new_head_runs": [
+        46912147679
+      ],
+      "host": "pending"
+    }
+  ],
+  "verification_note": "55 Quick4 regression tests passed and all 3 CI workflows succeeded. The exact local source builds are diagnostic O0 and do not establish release CPU performance. No physical FL Studio environment available. No plugin-specific production merge approved by this record."
+}
